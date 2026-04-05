@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "resource": "EventTrigger",
+      "key": "2c580e3f-0c9a-4572-a256-76b786c81270",
+      "id": "EventTrigger2c580e3f-0c9a-4572-a256-76b786c81270",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "2c580e3f-0c9a-4572-a256-76b786c81270",
+          "isExpression": false
+        },
+        "EntryPointUniqueId": {
+          "defaultValue": "3aaa3153-52c3-4cba-9dc7-658915c91f32",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "true",
+        "Connector": "uipath-google-drive",
+        "ActivityName": "New Invoice Uploaded",
+        "BindingsVersion": "2.2",
+        "ObjectName": "File",
+        "Operation": "FILE_CREATED",
+        "FilterExpression": "(ParentID == '1TBSDHUzWkB7onVeJaGpzUnfZJlt0A2Po') && ((Extension == 'pdf'))"
+      }
+    },
+    {
+      "resource": "Property",
+      "key": "FILE_CREATED",
+      "value": {
+        "ParentDriveID": {
+          "defaultValue": "0APX2kGMPKcisUk9PVA",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "TriggerCreateParameters": "ParentDriveID",
+        "DebugQueryParameters": "ParentDriveID",
+        "BindingsVersion": "2.2",
+        "ObjectName": "File",
+        "ActivityName": "New Invoice Uploaded",
+        "ParentResourceKey": "EventTrigger.2c580e3f-0c9a-4572-a256-76b786c81270"
+      },
+      "id": "Property_Event_start"
+    },
+    {
+      "resource": "Connection",
+      "key": "2c580e3f-0c9a-4572-a256-76b786c81270",
+      "id": "Connection2c580e3f-0c9a-4572-a256-76b786c81270",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "2c580e3f-0c9a-4572-a256-76b786c81270",
+          "isExpression": false,
+          "displayName": "uipath-google-drive connection"
+        }
+      },
+      "metadata": {
+        "ActivityName": "New Invoice Uploaded",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "uipath-google-drive connection",
+        "UseConnectionService": "true",
+        "Connector": "uipath-google-drive"
+      }
+    }
+  ]
+}
